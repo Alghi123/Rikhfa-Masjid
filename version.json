@@ -1,6 +1,6 @@
 {
-  "version_code": 6,
-  "version_name": "3.5",
-  "download_url": "https://github.com/Alghi123/Rikhfa-Masjid/releases/download/3.5/Rikhfa.Masjid.3.5.apk",
-  "release_notes": "1. Pembaruan tampilan (UI) dengan tata letak dua QR Code yang lebih rapi serta akses cepat tombol WhatsApp.\n2. Fitur pintasan keluar aplikasi ke launcher lain dengan menekan tombol Panah Kiri di remote TV 5x cepat.\n3. Peningkatan integrasi dan sinkronisasi dengan aplikasi Rikhfa Masjid Remote.\n4. Optimalisasi sinkronisasi waktu RTC otomatis setiap 30 detik.\n5. Perbaikan stabilitas koneksi Wi-Fi RTC saat STB baru menyala.\n\nHUBUNGI ADMIN JIKA ADA KENDALA WA 089648364519"
+  "version_code": 7,
+  "version_name": "3.6",
+  "download_url": "https://github.com/Alghi123/Rikhfa-Masjid/releases/download/3.6/Rikhfa.Masjid.3.6.apk",
+  "release_notes": "1. Perbaikan bug fokus remote (D-Pad) yang nyangkut di kolom pencarian Provinsi/Kota pada STB tertentu (seperti Jiuzhou X1 Prime C).\n2. Pembaruan tautan QR Code unduh aplikasi Rikhfa Masjid Remote v1.1.\n\nHUBUNGI ADMIN JIKA ADA KENDALA WA 089648364519"
 }
